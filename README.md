@@ -1,4 +1,6 @@
 # Pinocchio Secp256r1 Vault
+[![Rust](https://img.shields.io/badge/Rust-%23000000.svg?e&logo=rust&logoColor=white)](#)
+[![Solana](https://img.shields.io/badge/Solana-9945FF?logo=solana&logoColor=fff)](#)
 
 This is my implementation of the [Pinocchio Secp256r1 Vault Challenge](https://learn.blueshift.gg/en/challenges/pinocchio-secp256r1-vault) from Blueshift. This challenge teaches how to build a secure vault that uses Secp256r1 signatures for authentication, enabling modern authentication methods like passkeys and biometric authentication.
 
